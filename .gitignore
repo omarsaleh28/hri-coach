@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+vision/models/
+.DS_Store
+# study data with real names must never be committed (anonymise first)
+docs/study/raw/
